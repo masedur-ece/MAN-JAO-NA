@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#fff0f5" />
+<meta name="description" content="MAN JA NA! — A little fight. A lot of love. Your playful relationship mood repair station." />
+<title>MAN JA NA! — A little fight. A lot of love.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fredoka:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+<header class="site-header">
+  <a class="brand" href="#home" aria-label="Man Ja Na home"><span class="brand-heart">♥</span><span>MAN JA NA<span class="brand-bang">!</span><small>A LITTLE FIGHT. A LOT OF LOVE.</small></span></a>
+  <button class="mobile-menu" id="mobileMenu" aria-label="Open menu">☰</button>
+  <nav id="mainNav">
+    <a href="#home" data-i18n="navHome">Home</a><a href="#mood" data-i18n="navMood">Mood Fix</a><a href="#sorry" data-i18n="navSorry">Sorry Zone</a><a href="#shayari" data-i18n="navShayari">Shayari</a><a href="#fun" data-i18n="navFun">Smile Factory</a><a href="#letter" data-i18n="navLetter">Love Letter</a>
+  </nav>
+  <div class="header-actions"><select id="language" aria-label="Language"><option value="en">EN</option><option value="bn">বাংলা</option><option value="hi">हिन्दी</option></select><button class="theme-toggle" id="soundToggle" aria-label="Toggle sound effects" title="Sound effects">🔊</button><button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">☾</button></div>
+</header>
+
+<main>
+<section class="hero section-wrap" id="home">
+  <div class="hero-copy">
+    <div class="eyebrow"><span class="pulse"></span><span data-i18n="eyebrow">YOUR PERSONAL LOVE REPAIR STATION</span></div>
+    <h1 data-i18n="heroTitle">Oh no!<br>Someone is <em>angry?</em> 🥺</h1>
+    <p class="hero-sub" data-i18n="heroSub">A little sorry, a little shayari, and a whole lot of love. Let's make that smile come back.</p>
+    <div class="hero-buttons"><a class="btn btn-primary" href="#mood" data-i18n="fixMood">Fix the mood <span>♥</span></a><button class="btn btn-ghost" id="surpriseTop" data-i18n="surpriseMe">Surprise me ✨</button></div>
+    <div class="hero-proof"><span class="avatar-stack"><i>🥺</i><i>💗</i><i>🧸</i></span><span data-i18n="heroFoot">For the ones who care enough to make it right.</span></div>
+  </div>
+  <div class="hero-art">
+    <div class="art-spark spark-a">✦</div><div class="art-spark spark-b">♡</div><div class="art-spark spark-c">✧</div>
+    <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+    <div class="hero-blob"><div class="bear">
+      <div class="ear ear-left"></div><div class="ear ear-right"></div><div class="bear-face"><div class="eye eye-left"></div><div class="eye eye-right"></div><div class="blush blush-left"></div><div class="blush blush-right"></div><div class="muzzle"><span></span></div></div>
+      <div class="bear-body"><div class="belly-heart">♥</div></div><div class="bear-arm arm-left"></div><div class="bear-arm arm-right"></div>
+    </div><div class="heart-float heart-one">♥</div><div class="heart-float heart-two">♥</div><div class="tiny-note">sorry? 🥹</div></div>
+    <div class="floating-card card-note"><span>💌</span><div><b>A little note</b><small>Just for you</small></div></div>
+    <div class="floating-card card-mood"><span>💗</span><div><b>Mood: improving</b><small>One smile at a time</small></div></div>
+  </div>
+</section>
+
+<section class="ticker"><div>LESS EGO <span>♥</span> MORE HUGS <span>♥</span> SAY IT WITH LOVE <span>♥</span> MAKE ROOM FOR UNDERSTANDING <span>♥</span> LESS EGO <span>♥</span> MORE HUGS <span>♥</span></div></section>
+
+<section class="section-wrap mood-section" id="mood">
+  <div class="section-heading"><div><div class="eyebrow">FIRST, LET'S UNDERSTAND</div><h2>What's the <em>vibe</em> right now?</h2></div><p>No judgement here. Pick what feels closest and we'll find a little something to help.</p></div>
+  <div class="mood-layout">
+    <div class="mood-options" id="moodOptions">
+      <button class="mood-option selected" data-mood="angry"><span>😡</span><b>Angry</b><small>Steam coming out</small></button>
+      <button class="mood-option" data-mood="sad"><span>🥺</span><b>Sad</b><small>Need a soft moment</small></button>
+      <button class="mood-option" data-mood="ignored"><span>🙄</span><b>Ignoring me</b><small>Left on read?</small></button>
+      <button class="mood-option" data-mood="missing"><span>💔</span><b>Missing someone</b><small>Wish you were here</small></button>
+      <button class="mood-option" data-mood="dramatic"><span>😂</span><b>Being dramatic</b><small>For the plot</small></button>
+      <button class="mood-option" data-mood="smile"><span>💗</span><b>Just because</b><small>Spread some love</small></button>
+    </div>
+    <div class="mood-result">
+      <div class="result-top"><span class="result-icon" id="resultIcon">🫶</span><span class="pill">YOUR LITTLE MOOD PLAN</span></div>
+      <h3 id="resultTitle">Let's lower the temperature.</h3><p id="resultText">A sincere apology works better than a hundred excuses. Start gently, listen properly, and give them room to feel heard.</p>
+      <div class="result-actions"><a href="#sorry" class="text-link">Find the right words <span>↗</span></a><button class="small-round" id="newMoodTip" aria-label="New suggestion">↻</button></div>
+      <div class="result-decoration">♡</div>
+    </div>
+  </div>
+</section>
+
+<section class="section-wrap content-section" id="sorry">
+  <div class="section-heading"><div><div class="eyebrow">A GOOD PLACE TO START</div><h2>The <em>Sorry</em> Zone 💌</h2></div><p>Not every apology needs a grand speech. Sometimes the right few words mean everything.</p></div>
+  <div class="generator-panel">
+    <div class="generator-controls"><label for="sorryTone">Pick your apology style</label><select id="sorryTone"><option value="heartfelt">Heartfelt</option><option value="cute">Cute & sweet</option><option value="funny">Light & funny</option><option value="romantic">Romantic</option><option value="short">Short & simple</option></select><button class="btn btn-primary" id="generateSorry">Find my words ✨</button></div>
+    <div class="message-card" id="sorryCard"><span class="quote-mark">“</span><p id="sorryMessage">I know I messed up, and I'm genuinely sorry. I don't want to win an argument; I want to understand you and make things better. ❤️</p><div class="message-actions"><span class="message-tag">A LITTLE HEART, A LOT OF HONESTY</span><div><button class="icon-button" id="copySorry" title="Copy">▢</button><button class="icon-button" id="shareSorry" title="Share">↗</button><button class="icon-button" id="nextSorry" title="Next message">↻</button></div></div></div>
+  </div>
+</section>
+
+<section class="section-wrap shayari-section" id="shayari">
+  <div class="section-heading"><div><div class="eyebrow">WHEN WORDS NEED A LITTLE MAGIC</div><h2>Shayari <em>Studio</em> ✍️</h2></div><p>For the feelings that are easier to say in poetry. Pick a language, find a line, send a little warmth.</p></div>
+  <div class="shayari-toolbar"><div class="chip-group" id="shayariCategories"><button class="chip active" data-category="romantic">Romantic</button><button class="chip" data-category="sorry">Manane wali</button><button class="chip" data-category="funny">Funny</button><button class="chip" data-category="sad">Emotional</button></div><select id="shayariLanguage" aria-label="Poetry language"><option value="en">English</option><option value="hi">हिन्दी</option><option value="bn">বাংলা</option></select></div>
+  <div class="poetry-card"><div class="poetry-flower">✿</div><div class="poetry-label">A LITTLE POETRY FOR YOU</div><p id="poemText">If I could wrap a smile in a note,<br>I'd send a thousand, just to help you float.<br>No perfect words, no grand display,<br>Just hoping we find our way today. 💗</p><div class="poetry-footer"><span id="poemAuthor">— A little love note</span><div><button class="btn btn-outline" id="copyPoem">Copy</button><button class="btn btn-primary" id="newPoem">Another one ↻</button></div></div></div>
+</section>
+
+<section class="section-wrap split-section" id="music">
+  <div class="split-art music-art"><div class="vinyl"><div class="vinyl-center">♫</div></div><div class="music-heart">♥</div><div class="music-caption">press play on a softer day</div></div>
+  <div class="split-copy"><div class="eyebrow">A SOUNDTRACK FOR THE HEART</div><h2>Music <em>Therapy</em> 🎧</h2><p>Some feelings need a melody. Explore a few mood-based playlists and let the music do its thing.</p><div class="playlist-list">
+    <a href="https://www.youtube.com/results?search_query=romantic+hindi+songs+playlist" target="_blank" rel="noopener"><span>💞</span><div><b>Soft & romantic</b><small>For butterflies and warm hugs</small></div><i>↗</i></a>
+    <a href="https://www.youtube.com/results?search_query=bengali+romantic+songs+playlist" target="_blank" rel="noopener"><span>🌸</span><div><b>Bengali love songs</b><small>Moner kotha, gaaner sure</small></div><i>↗</i></a>
+    <a href="https://www.youtube.com/results?search_query=feel+good+happy+songs+playlist" target="_blank" rel="noopener"><span>☀️</span><div><b>From blue to bright</b><small>A little lift for a low day</small></div><i>↗</i></a>
+  </div><small class="fine-print">Opens official YouTube search results. Music belongs to its respective creators.</small></div>
+</section>
+
+<section class="section-wrap reels-section" id="reels">
+  <div class="section-heading"><div><div class="eyebrow">SCROLL A LITTLE, SMILE A LOT</div><h2>Reel <em>Therapy</em> 📱</h2></div><p>A tiny collection of wholesome rabbit holes. Find a funny couple moment or send a video that says it all.</p></div>
+  <div class="reel-grid">
+    <a class="reel-card reel-one" href="https://www.youtube.com/results?search_query=wholesome+funny+couple+moments" target="_blank" rel="noopener"><span>😂</span><b>Couple chaos</b><small>Funny, relatable moments</small><i>Watch videos ↗</i></a>
+    <a class="reel-card reel-two" href="https://www.youtube.com/results?search_query=cute+wholesome+couple+moments" target="_blank" rel="noopener"><span>🧸</span><b>Soft moments</b><small>Instant serotonin</small><i>Watch videos ↗</i></a>
+    <a class="reel-card reel-three" href="https://www.youtube.com/results?search_query=long+distance+relationship+wholesome" target="_blank" rel="noopener"><span>🌙</span><b>Distance, not feelings</b><small>For the miles-between us</small><i>Watch videos ↗</i></a>
+  </div>
+</section>
+
+<section class="section-wrap fun-section" id="fun">
+  <div class="section-heading"><div><div class="eyebrow">EMERGENCY SMILE DEPARTMENT</div><h2>Smile <em>Factory</em> 😂</h2></div><p>Because sometimes the best repair tool is a ridiculous joke or a very specific compliment.</p></div>
+  <div class="fun-grid">
+    <div class="fun-card joke-card"><div class="fun-emoji">🤡</div><span class="pill">RANDOM RELATIONSHIP JOKE</span><p id="jokeText">Relationship status: waiting for the other person to say “I'm not angry” in a tone that means it.</p><button class="text-link" id="newJoke">Another joke ↻</button></div>
+    <div class="fun-card compliment-card"><div class="fun-emoji">🌷</div><span class="pill">COMPLIMENT MACHINE</span><p id="complimentText">You make ordinary days feel like the best part of a movie.</p><button class="text-link" id="newCompliment">Give me another ✨</button></div>
+    <div class="fun-card hug-card"><div class="hug-emoji" id="hugEmoji">🧸</div><span class="pill">VIRTUAL HUG DELIVERY</span><h3>Sending a warm one!</h3><p id="hugText">No words needed. Just a little squeeze from afar.</p><button class="btn btn-primary" id="sendHug">Send a hug 🤗</button></div>
+  </div>
+</section>
+
+<section class="section-wrap letter-section" id="letter">
+  <div class="letter-intro"><div class="eyebrow">SOME THINGS DESERVE A LETTER</div><h2>Write a little<br><em>something lovely.</em></h2><p>Create a personal note for someone who matters. Make it heartfelt, funny, romantic or simply you.</p><div class="letter-stamp">MADE WITH<br>♥ & A LITTLE COURAGE</div></div>
+  <form class="letter-form" id="letterForm">
+    <div class="form-row"><label>Your name (optional)<input id="senderName" placeholder="The person who cares..." maxlength="35"></label><label>Their nickname<input id="recipientName" placeholder="My favourite human..." maxlength="35"></label></div>
+    <div class="form-row"><label>Choose a vibe<select id="letterTone"><option value="heartfelt">Heartfelt</option><option value="romantic">Romantic</option><option value="cute">Cute</option><option value="funny">Funny</option><option value="sorry">I'm sorry</option></select></label><label>Language<select id="letterLanguage"><option value="en">English</option><option value="bn">বাংলা</option><option value="hi">हिन्दी</option></select></label></div>
+    <label>A few words of your own (optional)<textarea id="letterExtra" rows="3" maxlength="300" placeholder="Add an inside joke, a memory, or what you want them to know..."></textarea></label>
+    <button class="btn btn-primary full-btn" type="submit">Create my letter 💌</button>
+    <p class="fine-print">Your letter is created in this browser. Nothing is uploaded or saved to a server.</p>
+  </form>
+</section>
+
+<section class="section-wrap letter-output hidden" id="letterOutput">
+  <div class="letter-paper"><div class="paper-top">A NOTE FROM THE HEART <span>♥</span></div><h3 id="letterGreeting">Hey, my favourite human...</h3><p id="letterBody"></p><p id="letterSignoff"></p><div class="paper-bottom">MAN JA NA! · SENT WITH LOVE</div></div>
+  <div class="output-actions"><button class="btn btn-primary" id="copyLetter">Copy letter</button><button class="btn btn-outline" id="shareLetter">Share letter ↗</button><button class="btn btn-ghost" id="editLetter">Edit</button></div>
+</section>
+
+<section class="final-cta"><div class="cta-hearts">♡　♥　♡</div><div class="eyebrow">A GENTLE REMINDER</div><h2>Love isn't about never fighting.<br><em>It's about finding your way back.</em></h2><p>Listen. Apologize when you mean it. Laugh when you can. Give space when it's needed.</p><a href="#home" class="btn btn-light">Back to the top ↑</a></section>
+</main>
+
+<footer class="site-footer"><a class="brand footer-brand" href="#home"><span class="brand-heart">♥</span><span>MAN JA NA!<small>A LITTLE FIGHT. A LOT OF LOVE.</small></span></a><p>Made with a little bit of love and a lot of effort. 💗</p><div><a href="#home">Home</a><a href="#mood">Mood fix</a><a href="#letter">Write a letter</a><a href="mailto:hello@example.com">Contact</a></div><small>© <span id="year"></span> MAN JA NA! · Be kind to each other.</small></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="surprise-modal hidden" id="surpriseModal" role="dialog" aria-modal="true" aria-labelledby="surpriseTitle"><div class="modal-card"><button class="modal-close" id="closeModal" aria-label="Close">×</button><div class="modal-sparkle">✨💗✨</div><div class="eyebrow">A LITTLE SURPRISE FOR YOU</div><h2 id="surpriseTitle">You are someone's favourite notification.</h2><p id="surpriseText">Don't forget to tell them that, too.</p><button class="btn btn-primary" id="anotherSurprise">One more! ↻</button></div></div>
+<script src="script.js"></script>
+</body></html>

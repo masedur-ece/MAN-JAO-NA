@@ -1,0 +1,2127 @@
+/* ================================================================
+   MAN JAO NA! — ORGANIZED STYLESHEET
+   HOW TO CUSTOMISE:
+   1. Start with Section 01 to change the site's colours and fonts.
+   2. Each section below controls a specific part of the website.
+   3. Responsive rules are near the bottom; they control tablet/mobile.
+   4. Keep the CSS selectors (the text before { }) unchanged unless
+      you also update the matching class names in the HTML.
+   ================================================================ */
+
+
+/* ================================================================
+   01. IMPORTS & GLOBAL DESIGN SETTINGS
+   ================================================================ */
+
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fredoka:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap");
+
+:root {
+    --bg: #fff9fb;
+    --surface: #fff;
+    --surface2: #fff0f5;
+    --ink: #34263a;
+    --muted: #887985;
+    --pink: #e85d8b;
+    --pink2: #c64270;
+    --lav: #b78ae0;
+    --line: #f2dce5;
+    --shadow: 0 18px 55px rgba(164,83,119,.12);
+    --radius: 26px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "DM Sans","Noto Sans Bengali","Noto Sans Devanagari",sans-serif;
+    overflow-x: hidden;
+}
+
+body.dark {
+    --bg: #191522;
+    --surface: #241e30;
+    --surface2: #302438;
+    --ink: #fff1f7;
+    --muted: #c2afbf;
+    --line: #493347;
+    --shadow: 0 18px 55px rgba(0,0,0,.24);
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,input,select,textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+
+/* ================================================================
+   02. BACKGROUND DECORATIONS
+   ================================================================ */
+
+.ambient {
+    position: fixed;
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    filter: blur(90px);
+    opacity: .18;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.ambient-one {
+    background: #f6a8c5;
+    top: 10%;
+    left: -240px;
+}
+
+.ambient-two {
+    background: #c7a8ed;
+    right: -260px;
+    top: 45%;
+}
+
+
+/* ================================================================
+   03. HEADER, BRAND & NAVIGATION
+   ================================================================ */
+
+.site-header {
+    height: 82px;
+    padding: 0 max(5vw,24px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    position: sticky;
+    top: 0;
+    background: color-mix(in srgb,var(--bg) 88%,transparent);
+    backdrop-filter: blur(18px);
+    z-index: 20;
+    border-bottom: 1px solid color-mix(in srgb,var(--line) 65%,transparent);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font: 700 20px Fredoka,sans-serif;
+    letter-spacing: -.5px;
+    color: var(--ink);
+    white-space: nowrap;
+}
+
+.brand-heart {
+    width: 38px;
+    height: 38px;
+    background: var(--pink);
+    color: white;
+    display: grid;
+    place-items: center;
+    border-radius: 13px 13px 13px 4px;
+    font-size: 20px;
+    transform: rotate(-5deg);
+}
+
+.brand small {
+    display: block;
+    font: 700 8px "DM Sans",sans-serif;
+    letter-spacing: 1.5px;
+    color: var(--muted);
+    margin-top: 1px;
+}
+
+.brand-bang {
+    color: var(--pink);
+}
+
+
+/* ================================================================
+   OTHER COMPONENT STYLES
+   ================================================================ */
+
+nav {
+    display: flex;
+    gap: 24px;
+}
+
+
+/* ================================================================
+   03. HEADER, BRAND & NAVIGATION
+   ================================================================ */
+
+nav a,.site-footer a {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--muted);
+    transition: .2s;
+}
+
+nav a:hover,.site-footer a:hover {
+    color: var(--pink);
+}
+
+.header-actions {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.header-actions select,.theme-toggle,.mobile-menu {
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--ink);
+    border-radius: 12px;
+    padding: 9px 11px;
+}
+
+.theme-toggle {
+    font-size: 17px;
+    width: 38px;
+    height: 38px;
+}
+
+.mobile-menu {
+    display: none;
+}
+
+
+/* ================================================================
+   04. SHARED LAYOUT, BUTTONS & TYPOGRAPHY
+   ================================================================ */
+
+.section-wrap {
+    width: min(1120px,90%);
+    margin: 0 auto;
+}
+
+
+/* ================================================================
+   05. HOMEPAGE HERO & TEDDY BEAR ILLUSTRATION
+   ================================================================ */
+
+.hero {
+    min-height: 610px;
+    display: grid;
+    grid-template-columns: 1.03fr .97fr;
+    align-items: center;
+    gap: 30px;
+    padding-top: 45px;
+    padding-bottom: 65px;
+}
+
+
+/* ================================================================
+   04. SHARED LAYOUT, BUTTONS & TYPOGRAPHY
+   ================================================================ */
+
+.eyebrow {
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    color: var(--pink2);
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.pulse {
+    width: 7px;
+    height: 7px;
+    background: #66bd91;
+    border-radius: 50%;
+    box-shadow: 0 0 0 5px #66bd9122;
+}
+
+
+/* ================================================================
+   05. HOMEPAGE HERO & TEDDY BEAR ILLUSTRATION
+   ================================================================ */
+
+.hero h1 {
+    font: 600 clamp(48px,6.2vw,78px)/.99 Fredoka,sans-serif;
+    letter-spacing: -2.8px;
+    margin: 22px 0 18px;
+}
+
+.hero h1 em,h2 em {
+    font-family: "Playfair Display",serif;
+    color: var(--pink);
+    font-weight: 600;
+}
+
+.hero-sub {
+    font-size: 16px;
+    line-height: 1.8;
+    color: var(--muted);
+    max-width: 460px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 28px;
+    flex-wrap: wrap;
+}
+
+
+/* ================================================================
+   04. SHARED LAYOUT, BUTTONS & TYPOGRAPHY
+   ================================================================ */
+
+.btn {
+    border: 0;
+    border-radius: 14px;
+    padding: 14px 20px;
+    font-weight: 700;
+    font-size: 13px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    transition: transform .2s,box-shadow .2s;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+}
+
+.btn-primary {
+    background: var(--pink);
+    color: white;
+    box-shadow: 0 10px 22px #e85d8b35;
+}
+
+.btn-primary:hover {
+    background: var(--pink2);
+    box-shadow: 0 13px 25px #e85d8b48;
+}
+
+.btn-ghost {
+    background: var(--surface);
+    color: var(--ink);
+    border: 1px solid var(--line);
+}
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid var(--line);
+    color: var(--ink);
+}
+
+.btn-light {
+    background: #fff;
+    color: #c64270;
+}
+
+
+/* ================================================================
+   05. HOMEPAGE HERO & TEDDY BEAR ILLUSTRATION
+   ================================================================ */
+
+.hero-proof {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--muted);
+    font-size: 11px;
+    margin-top: 38px;
+}
+
+.avatar-stack {
+    display: flex;
+    padding-left: 5px;
+}
+
+.avatar-stack i {
+    font-style: normal;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: var(--surface2);
+    border: 2px solid var(--bg);
+    display: grid;
+    place-items: center;
+    margin-left: -5px;
+}
+
+.hero-art {
+    height: 480px;
+    position: relative;
+    display: grid;
+    place-items: center;
+}
+
+.hero-blob {
+    width: min(390px,85%);
+    height: 390px;
+    background: linear-gradient(145deg,#ffe1eb,#f8c5d9 55%,#e8d7fb);
+    border-radius: 48% 52% 46% 54%/47% 42% 58% 53%;
+    position: relative;
+    display: grid;
+    place-items: center;
+    box-shadow: 0 30px 70px #d47da32b;
+    animation: blob 9s ease-in-out infinite;
+}
+
+.orbit {
+    position: absolute;
+    border: 1px dashed #e9a9c3;
+    border-radius: 50%;
+    width: 440px;
+    height: 440px;
+    animation: spin 35s linear infinite;
+}
+
+.orbit-two {
+    width: 500px;
+    height: 500px;
+    animation-direction: reverse;
+    opacity: .5;
+}
+
+.bear {
+    position: relative;
+    width: 210px;
+    height: 260px;
+    animation: bob 3s ease-in-out infinite;
+}
+
+.ear {
+    position: absolute;
+    top: 10px;
+    width: 66px;
+    height: 66px;
+    border-radius: 50%;
+    background: #b98263;
+    border: 7px solid #a66f53;
+    z-index: 0;
+}
+
+.ear:after {
+    content: "";
+    position: absolute;
+    inset: 9px;
+    background: #e7b3a0;
+    border-radius: 50%;
+}
+
+.ear-left {
+    left: 18px;
+}
+
+.ear-right {
+    right: 18px;
+}
+
+.bear-face {
+    position: absolute;
+    top: 25px;
+    left: 17px;
+    width: 176px;
+    height: 160px;
+    border-radius: 48% 48% 45% 45%;
+    background: linear-gradient(140deg,#d6a17d,#b98263);
+    z-index: 2;
+    box-shadow: inset -8px -9px #98654b22;
+}
+
+.eye {
+    position: absolute;
+    top: 65px;
+    width: 9px;
+    height: 12px;
+    border-radius: 50%;
+    background: #3c2930;
+}
+
+.eye-left {
+    left: 49px;
+}
+
+.eye-right {
+    right: 49px;
+}
+
+.blush {
+    position: absolute;
+    top: 87px;
+    width: 25px;
+    height: 12px;
+    border-radius: 50%;
+    background: #ed9aa1;
+    opacity: .8;
+    filter: blur(2px);
+}
+
+.blush-left {
+    left: 22px;
+}
+
+.blush-right {
+    right: 22px;
+}
+
+.muzzle {
+    position: absolute;
+    top: 84px;
+    left: 62px;
+    width: 52px;
+    height: 38px;
+    border-radius: 50%;
+    background: #f4d6c1;
+}
+
+.muzzle span {
+    position: absolute;
+    top: 11px;
+    left: 21px;
+    width: 10px;
+    height: 8px;
+    background: #51343b;
+    border-radius: 50%;
+}
+
+.muzzle:after {
+    content: "";
+    position: absolute;
+    width: 12px;
+    height: 8px;
+    border-bottom: 2px solid #51343b;
+    border-radius: 50%;
+    left: 20px;
+    top: 17px;
+}
+
+.bear-body {
+    position: absolute;
+    top: 160px;
+    left: 32px;
+    width: 146px;
+    height: 120px;
+    border-radius: 48% 48% 42% 42%;
+    background: #bd896a;
+    z-index: 1;
+}
+
+.belly-heart {
+    position: absolute;
+    top: 38px;
+    left: 60px;
+    color: #fbe3e8;
+    font-size: 28px;
+}
+
+.bear-arm {
+    position: absolute;
+    top: 180px;
+    width: 53px;
+    height: 82px;
+    border-radius: 40px;
+    background: #c18d6c;
+    z-index: 3;
+}
+
+
+/* ================================================================
+   OTHER COMPONENT STYLES
+   ================================================================ */
+
+.arm-left {
+    left: 8px;
+    transform: rotate(28deg);
+}
+
+.arm-right {
+    right: 8px;
+    transform: rotate(-28deg);
+}
+
+
+/* ================================================================
+   05. HOMEPAGE HERO & TEDDY BEAR ILLUSTRATION
+   ================================================================ */
+
+.heart-float {
+    position: absolute;
+    color: #e85d8b;
+    font-size: 34px;
+    animation: float 3s ease-in-out infinite;
+}
+
+
+/* ================================================================
+   OTHER COMPONENT STYLES
+   ================================================================ */
+
+.heart-one {
+    top: 60px;
+    right: 45px;
+}
+
+.heart-two {
+    bottom: 90px;
+    left: 35px;
+    font-size: 23px;
+    animation-delay: 1s;
+}
+
+
+/* ================================================================
+   05. HOMEPAGE HERO & TEDDY BEAR ILLUSTRATION
+   ================================================================ */
+
+.tiny-note {
+    position: absolute;
+    right: -30px;
+    bottom: 75px;
+    background: white;
+    color: #c64270;
+    padding: 10px 15px;
+    border-radius: 13px;
+    font: 600 13px Fredoka;
+    box-shadow: var(--shadow);
+    transform: rotate(7deg);
+}
+
+.art-spark {
+    position: absolute;
+    color: var(--pink);
+    font-size: 27px;
+    z-index: 2;
+}
+
+
+/* ================================================================
+   OTHER COMPONENT STYLES
+   ================================================================ */
+
+.spark-a {
+    top: 28px;
+    left: 65px;
+}
+
+.spark-b {
+    top: 90px;
+    right: 20px;
+}
+
+.spark-c {
+    bottom: 45px;
+    right: 90px;
+}
+
+
+/* ================================================================
+   05. HOMEPAGE HERO & TEDDY BEAR ILLUSTRATION
+   ================================================================ */
+
+.floating-card {
+    position: absolute;
+    background: var(--surface);
+    padding: 12px 16px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--line);
+}
+
+.floating-card>span {
+    font-size: 24px;
+}
+
+.floating-card b,.floating-card small {
+    display: block;
+}
+
+.floating-card b {
+    font-size: 11px;
+}
+
+.floating-card small {
+    font-size: 9px;
+    color: var(--muted);
+    margin-top: 3px;
+}
+
+.card-note {
+    top: 42px;
+    left: 0;
+    transform: rotate(-5deg);
+}
+
+.card-mood {
+    bottom: 38px;
+    right: -5px;
+    transform: rotate(4deg);
+}
+
+
+/* ================================================================
+   06. ANIMATIONS & MOVEMENT
+   ================================================================ */
+
+@keyframes bob {
+    50% {
+        transform: translateY(-10px) rotate(1deg);
+    }
+}
+
+@keyframes float {
+    50% {
+        transform: translateY(-14px) rotate(12deg);
+    }
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes blob {
+    50% {
+        border-radius: 54% 46% 52% 48%/42% 54% 46% 58%;
+    }
+}
+
+
+/* ================================================================
+   07. TICKER / SCROLLING MESSAGE STRIP
+   ================================================================ */
+
+.ticker {
+    overflow: hidden;
+    background: var(--surface2);
+    border-block: 1px solid var(--line);
+    padding: 15px 0;
+    white-space: nowrap;
+    color: var(--pink2);
+    font: 600 11px Fredoka;
+    letter-spacing: 2px;
+}
+
+.ticker div {
+    width: max-content;
+    animation: marquee 30s linear infinite;
+}
+
+.ticker span {
+    padding: 0 28px;
+    color: #d99ab5;
+}
+
+
+/* ================================================================
+   06. ANIMATIONS & MOVEMENT
+   ================================================================ */
+
+@keyframes marquee {
+    to {
+        transform: translateX(-35%);
+    }
+}
+
+
+/* ================================================================
+   08. MOOD SELECTOR & MOOD RESULT CARD
+   ================================================================ */
+
+.mood-section,.content-section,.shayari-section,.reels-section,.fun-section {
+    padding-top: 105px;
+    padding-bottom: 40px;
+}
+
+
+/* ================================================================
+   OTHER COMPONENT STYLES
+   ================================================================ */
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 30px;
+    margin-bottom: 32px;
+}
+
+
+/* ================================================================
+   11. MUSIC / PLAYLIST SECTION
+   ================================================================ */
+
+.section-heading h2,.split-copy h2,.letter-intro h2 {
+    font: 600 clamp(34px,4vw,48px)/1.1 Fredoka;
+    margin: 12px 0 0;
+    letter-spacing: -1.2px;
+}
+
+
+/* ================================================================
+   OTHER COMPONENT STYLES
+   ================================================================ */
+
+.section-heading>p {
+    max-width: 380px;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.75;
+    margin: 0 0 3px;
+}
+
+
+/* ================================================================
+   08. MOOD SELECTOR & MOOD RESULT CARD
+   ================================================================ */
+
+.mood-layout {
+    display: grid;
+    grid-template-columns: 1.05fr .95fr;
+    gap: 20px;
+}
+
+.mood-options {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 12px;
+}
+
+.mood-option {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 20px 12px;
+    text-align: left;
+    transition: .2s;
+    color: var(--ink);
+}
+
+.mood-option:hover,.mood-option.selected {
+    border-color: #e88bad;
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px #d67a9d18;
+}
+
+.mood-option.selected {
+    background: var(--surface2);
+}
+
+.mood-option span {
+    display: block;
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.mood-option b,.mood-option small {
+    display: block;
+}
+
+.mood-option b {
+    font-size: 12px;
+}
+
+.mood-option small {
+    font-size: 10px;
+    color: var(--muted);
+    margin-top: 5px;
+}
+
+.mood-result {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(140deg,#fbe5ee,#f4eafa);
+    border-radius: 24px;
+    padding: 30px;
+    color: #4b3446;
+    min-height: 260px;
+}
+
+.result-top {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.result-icon {
+    font-size: 27px;
+}
+
+.pill {
+    font-size: 8px;
+    letter-spacing: 1.4px;
+    font-weight: 700;
+    color: #a34e70;
+    background: #fff9;
+    border-radius: 99px;
+    padding: 7px 10px;
+}
+
+.mood-result h3 {
+    font: 600 25px Fredoka;
+    margin: 22px 0 8px;
+}
+
+.mood-result p {
+    font-size: 12px;
+    line-height: 1.8;
+    color: #806778;
+    max-width: 420px;
+}
+
+.result-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 22px;
+}
+
+
+/* ================================================================
+   09. MESSAGE GENERATOR & CONTROLS
+   ================================================================ */
+
+.text-link {
+    border: 0;
+    background: none;
+    color: var(--pink2);
+    font-size: 12px;
+    font-weight: 700;
+    padding: 0;
+}
+
+
+/* ================================================================
+   08. MOOD SELECTOR & MOOD RESULT CARD
+   ================================================================ */
+
+.small-round {
+    width: 34px;
+    height: 34px;
+    border: 1px solid #e6b6c9;
+    background: #fff9;
+    border-radius: 50%;
+    color: #b94d76;
+    font-size: 19px;
+}
+
+.result-decoration {
+    position: absolute;
+    right: 22px;
+    bottom: -48px;
+    font-size: 160px;
+    color: #e9b6cb55;
+}
+
+
+/* ================================================================
+   09. MESSAGE GENERATOR & CONTROLS
+   ================================================================ */
+
+.generator-panel {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    gap: 18px;
+}
+
+.generator-controls {
+    background: var(--surface2);
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.generator-controls label,.letter-form label {
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.generator-controls select,.letter-form input,.letter-form select,.letter-form textarea,.shayari-toolbar select {
+    width: 100%;
+    padding: 12px 13px;
+    border-radius: 11px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--ink);
+    outline: none;
+    margin-top: 8px;
+    font-size: 12px;
+}
+
+.message-card {
+    position: relative;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    padding: 32px 35px;
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 230px;
+}
+
+.quote-mark {
+    font: 700 65px Georgia;
+    color: #efb2c9;
+    line-height: .7;
+}
+
+.message-card p {
+    font: italic 600 21px/1.55 "Playfair Display",serif;
+    max-width: 720px;
+    margin: 15px 0 30px;
+}
+
+.message-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid var(--line);
+    padding-top: 15px;
+}
+
+.message-tag {
+    font-size: 8px;
+    letter-spacing: 1.5px;
+    color: var(--muted);
+    font-weight: 700;
+}
+
+.message-actions>div {
+    display: flex;
+    gap: 7px;
+}
+
+.icon-button {
+    width: 34px;
+    height: 34px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: var(--surface2);
+    color: var(--pink2);
+}
+
+
+/* ================================================================
+   10. SHAYARI / POETRY SECTION
+   ================================================================ */
+
+.shayari-section {
+    padding-top: 95px;
+}
+
+.shayari-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.chip-group {
+    display: flex;
+    gap: 7px;
+    flex-wrap: wrap;
+}
+
+.chip {
+    padding: 9px 14px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--muted);
+    border-radius: 99px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.chip.active {
+    background: var(--pink);
+    border-color: var(--pink);
+    color: white;
+}
+
+.shayari-toolbar select {
+    width: auto;
+    margin: 0;
+    min-width: 130px;
+}
+
+.poetry-card {
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    background: linear-gradient(135deg,#f8e8f0,#f0e9fb);
+    border-radius: 26px;
+    padding: 48px 25px 25px;
+    color: #503b4c;
+    min-height: 300px;
+}
+
+.poetry-flower {
+    position: absolute;
+    right: 30px;
+    top: 15px;
+    font-size: 75px;
+    color: #dba9c2;
+    opacity: .55;
+}
+
+.poetry-label {
+    font-size: 9px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    color: #ad6887;
+}
+
+.poetry-card>p {
+    font: 600 clamp(19px,2.7vw,27px)/1.7 "Playfair Display",serif;
+    margin: 25px auto;
+    max-width: 700px;
+}
+
+.poetry-footer {
+    border-top: 1px solid #e6cad8;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 18px;
+    color: #936b82;
+    font-size: 10px;
+}
+
+.poetry-footer>div {
+    display: flex;
+    gap: 8px;
+}
+
+
+/* ================================================================
+   04. SHARED LAYOUT, BUTTONS & TYPOGRAPHY
+   ================================================================ */
+
+.poetry-footer .btn {
+    padding: 10px 13px;
+    font-size: 10px;
+}
+
+
+/* ================================================================
+   11. MUSIC / PLAYLIST SECTION
+   ================================================================ */
+
+.split-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: center;
+    padding-top: 110px;
+    padding-bottom: 60px;
+}
+
+.music-art {
+    height: 350px;
+    border-radius: 30px;
+    background: linear-gradient(140deg,#e9dcf9,#f9dbe8);
+    position: relative;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+}
+
+.vinyl {
+    width: 230px;
+    height: 230px;
+    border-radius: 50%;
+    background: repeating-radial-gradient(circle,#30263b 0 2px,#46364e 3px 5px);
+    box-shadow: 0 22px 35px #50334d45;
+    display: grid;
+    place-items: center;
+    animation: spin 18s linear infinite;
+}
+
+.vinyl-center {
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    background: #e78caf;
+    color: white;
+    display: grid;
+    place-items: center;
+    font-size: 27px;
+    border: 8px solid #f5c2d6;
+}
+
+.music-heart {
+    position: absolute;
+    right: 22%;
+    top: 20%;
+    font-size: 40px;
+    color: #e45f8c;
+    animation: float 3s infinite;
+}
+
+.music-caption {
+    position: absolute;
+    bottom: 22px;
+    background: #fff9;
+    padding: 10px 15px;
+    border-radius: 99px;
+    color: #8e5872;
+    font: 600 11px Fredoka;
+}
+
+.split-copy>p,.letter-intro>p {
+    font-size: 13px;
+    line-height: 1.8;
+    color: var(--muted);
+    max-width: 430px;
+}
+
+.playlist-list {
+    margin-top: 25px;
+    display: grid;
+    gap: 9px;
+}
+
+.playlist-list a {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 13px;
+    border: 1px solid var(--line);
+    border-radius: 15px;
+    background: var(--surface);
+    transition: .2s;
+}
+
+.playlist-list a:hover {
+    transform: translateX(4px);
+    border-color: #e6a3bc;
+}
+
+.playlist-list a>span {
+    font-size: 24px;
+}
+
+.playlist-list b,.playlist-list small {
+    display: block;
+}
+
+.playlist-list b {
+    font-size: 11px;
+}
+
+.playlist-list small {
+    font-size: 9px;
+    color: var(--muted);
+    margin-top: 4px;
+}
+
+.playlist-list i {
+    font-style: normal;
+    margin-left: auto;
+    color: var(--pink);
+}
+
+.fine-print {
+    font-size: 9px;
+    color: var(--muted);
+    line-height: 1.6;
+}
+
+
+/* ================================================================
+   12. REELS SECTION
+   ================================================================ */
+
+.reels-section {
+    padding-top: 90px;
+}
+
+.reel-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 14px;
+}
+
+.reel-card {
+    min-height: 205px;
+    border-radius: 22px;
+    padding: 23px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-end;
+    transition: .2s;
+}
+
+.reel-card:hover {
+    transform: translateY(-5px);
+}
+
+.reel-card>span {
+    font-size: 35px;
+    margin-bottom: auto;
+}
+
+.reel-card b {
+    font: 600 21px Fredoka;
+}
+
+.reel-card small {
+    font-size: 10px;
+    margin-top: 5px;
+    opacity: .75;
+}
+
+.reel-card i {
+    font-style: normal;
+    font-size: 10px;
+    font-weight: 700;
+    margin-top: 18px;
+}
+
+.reel-one {
+    background: #fbe2e8;
+    color: #7d3c58;
+}
+
+.reel-two {
+    background: #e8e0fa;
+    color: #5f4a85;
+}
+
+.reel-three {
+    background: #e3eff0;
+    color: #3e686a;
+}
+
+
+/* ================================================================
+   13. FUN, COMPLIMENTS & HUG CARDS
+   ================================================================ */
+
+.fun-section {
+    padding-top: 95px;
+}
+
+.fun-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 14px;
+}
+
+.fun-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    padding: 23px;
+    min-height: 230px;
+}
+
+.fun-emoji {
+    font-size: 31px;
+    margin-bottom: 18px;
+}
+
+.fun-card p {
+    font: 600 17px/1.5 "Playfair Display",serif;
+    min-height: 76px;
+}
+
+
+/* ================================================================
+   09. MESSAGE GENERATOR & CONTROLS
+   ================================================================ */
+
+.fun-card .text-link {
+    margin-top: 5px;
+}
+
+
+/* ================================================================
+   13. FUN, COMPLIMENTS & HUG CARDS
+   ================================================================ */
+
+.compliment-card {
+    background: var(--surface2);
+}
+
+.hug-card {
+    text-align: center;
+    background: linear-gradient(145deg,#fae4ed,#f0e8fb);
+}
+
+.hug-emoji {
+    font-size: 48px;
+    animation: bob 2.5s infinite;
+}
+
+.hug-card h3 {
+    font: 600 20px Fredoka;
+    color: #70435d;
+    margin: 8px 0;
+}
+
+.hug-card p {
+    font: 400 11px "DM Sans";
+    min-height: auto;
+    color: #8e6a80;
+}
+
+
+/* ================================================================
+   04. SHARED LAYOUT, BUTTONS & TYPOGRAPHY
+   ================================================================ */
+
+.hug-card .btn {
+    margin-top: 5px;
+}
+
+
+/* ================================================================
+   14. LOVE LETTER FORM & LETTER PREVIEW
+   ================================================================ */
+
+.letter-section {
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+    gap: 70px;
+    padding-top: 110px;
+    padding-bottom: 100px;
+    align-items: center;
+}
+
+.letter-intro h2 {
+    font-size: 47px;
+}
+
+.letter-stamp {
+    display: inline-block;
+    border: 1px dashed #e3a6bd;
+    border-radius: 50%;
+    padding: 18px 14px;
+    color: var(--pink2);
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-align: center;
+    line-height: 1.6;
+    transform: rotate(-12deg);
+    margin-top: 25px;
+}
+
+.letter-form {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 23px;
+    padding: 25px;
+    box-shadow: var(--shadow);
+    display: grid;
+    gap: 16px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 13px;
+}
+
+.letter-form input,.letter-form select,.letter-form textarea {
+    display: block;
+    resize: vertical;
+}
+
+.letter-form input:focus,.letter-form select:focus,.letter-form textarea:focus {
+    border-color: #e88bad;
+    box-shadow: 0 0 0 3px #e88bad20;
+}
+
+.full-btn {
+    width: 100%;
+}
+
+.letter-output {
+    padding-bottom: 90px;
+    display: grid;
+    justify-items: center;
+    gap: 18px;
+}
+
+
+/* ================================================================
+   OTHER COMPONENT STYLES
+   ================================================================ */
+
+.hidden {
+    display: none !important;
+}
+
+
+/* ================================================================
+   14. LOVE LETTER FORM & LETTER PREVIEW
+   ================================================================ */
+
+.letter-paper {
+    width: min(650px,100%);
+    padding: 42px 48px;
+    background: #fffaf0;
+    color: #57424a;
+    box-shadow: 0 20px 60px #5a34451b;
+    border-radius: 4px;
+    position: relative;
+}
+
+.letter-paper:before {
+    content: "";
+    position: absolute;
+    inset: 12px;
+    border: 1px solid #e9d5d1;
+    pointer-events: none;
+}
+
+.paper-top,.paper-bottom {
+    font-size: 8px;
+    letter-spacing: 2px;
+    color: #bd7a94;
+    font-weight: 700;
+}
+
+.paper-top {
+    display: flex;
+    justify-content: space-between;
+}
+
+.letter-paper h3 {
+    font: italic 600 27px "Playfair Display",serif;
+    margin-top: 38px;
+}
+
+.letter-paper p {
+    font: 14px/1.9 "Playfair Display",serif;
+    white-space: pre-wrap;
+}
+
+.paper-bottom {
+    text-align: center;
+    margin-top: 35px;
+}
+
+.output-actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+
+/* ================================================================
+   15. FINAL CALL-TO-ACTION & FOOTER
+   ================================================================ */
+
+.final-cta {
+    margin-top: 20px;
+    padding: 80px 20px;
+    text-align: center;
+    background: linear-gradient(130deg,#e95f8e,#b88be0);
+    color: white;
+}
+
+
+/* ================================================================
+   04. SHARED LAYOUT, BUTTONS & TYPOGRAPHY
+   ================================================================ */
+
+.final-cta .eyebrow {
+    color: #fff9;
+    justify-content: center;
+}
+
+
+/* ================================================================
+   15. FINAL CALL-TO-ACTION & FOOTER
+   ================================================================ */
+
+.final-cta h2 {
+    font: 600 clamp(27px,4vw,43px)/1.25 Fredoka;
+    margin: 18px 0;
+}
+
+.final-cta h2 em {
+    color: #fff0c9;
+}
+
+.final-cta p {
+    font-size: 12px;
+    color: #fffC;
+    margin: 0 auto 25px;
+    max-width: 520px;
+    line-height: 1.8;
+}
+
+.cta-hearts {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.site-footer {
+    padding: 35px 5vw 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.footer-brand {
+    font-size: 17px;
+}
+
+.site-footer p {
+    font-size: 10px;
+    color: var(--muted);
+}
+
+.site-footer>div {
+    display: flex;
+    gap: 17px;
+}
+
+.site-footer>small {
+    width: 100%;
+    text-align: center;
+    color: var(--muted);
+    font-size: 9px;
+    border-top: 1px solid var(--line);
+    padding-top: 20px;
+}
+
+
+/* ================================================================
+   16. TOAST NOTIFICATIONS & SURPRISE POPUP
+   ================================================================ */
+
+.toast {
+    position: fixed;
+    bottom: 25px;
+    left: 50%;
+    transform: translate(-50%,20px);
+    background: #34263a;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 99px;
+    font-size: 11px;
+    opacity: 0;
+    pointer-events: none;
+    transition: .25s;
+    z-index: 50;
+    box-shadow: var(--shadow);
+}
+
+.toast.show {
+    opacity: 1;
+    transform: translate(-50%,0);
+}
+
+.surprise-modal {
+    position: fixed;
+    inset: 0;
+    background: #25182dbb;
+    backdrop-filter: blur(7px);
+    display: grid;
+    place-items: center;
+    padding: 20px;
+    z-index: 60;
+}
+
+.modal-card {
+    position: relative;
+    width: min(430px,100%);
+    background: var(--surface);
+    border-radius: 27px;
+    padding: 42px 30px;
+    text-align: center;
+    box-shadow: var(--shadow);
+}
+
+.modal-close {
+    position: absolute;
+    right: 17px;
+    top: 12px;
+    border: 0;
+    background: transparent;
+    color: var(--muted);
+    font-size: 27px;
+}
+
+.modal-sparkle {
+    font-size: 42px;
+    margin-bottom: 18px;
+}
+
+
+/* ================================================================
+   04. SHARED LAYOUT, BUTTONS & TYPOGRAPHY
+   ================================================================ */
+
+.modal-card .eyebrow {
+    justify-content: center;
+}
+
+
+/* ================================================================
+   16. TOAST NOTIFICATIONS & SURPRISE POPUP
+   ================================================================ */
+
+.modal-card h2 {
+    font: 600 29px Fredoka;
+    margin: 17px 0 8px;
+}
+
+.modal-card p {
+    font-size: 12px;
+    color: var(--muted);
+    line-height: 1.7;
+    margin-bottom: 23px;
+}
+
+
+/* ================================================================
+   17. LANGUAGE-SPECIFIC FONT SETTINGS
+   ================================================================ */
+
+body.bn {
+    font-family: "Noto Sans Bengali","DM Sans",sans-serif;
+}
+
+body.hi {
+    font-family: "Noto Sans Devanagari","DM Sans",sans-serif;
+}
+
+
+/* ================================================================
+   18. RESPONSIVE DESIGN — TABLET & MOBILE
+   ================================================================ */
+
+@media (max-width:900px) {
+    nav {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 10px;
+    }
+
+    .hero {
+        min-height: 540px;
+    }
+
+    .hero-art {
+        transform: scale(.86);
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .section-heading>p {
+        max-width: 600px;
+    }
+
+    .split-section {
+        gap: 35px;
+    }
+
+    .letter-section {
+        gap: 35px;
+    }
+}
+
+@media (max-width:700px) {
+    .site-header {
+        height: 70px;
+        padding: 0 5%;
+        gap: 10px;
+    }
+
+    .brand {
+        font-size: 17px;
+    }
+
+    .brand-heart {
+        width: 33px;
+        height: 33px;
+    }
+
+    .mobile-menu {
+        display: block;
+        margin-left: auto;
+    }
+
+    .header-actions {
+        gap: 5px;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 69px;
+        left: 0;
+        right: 0;
+        background: var(--surface);
+        padding: 18px 5%;
+        border-bottom: 1px solid var(--line);
+        flex-wrap: wrap;
+        box-shadow: var(--shadow);
+    }
+
+    nav.open {
+        display: flex;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding-top: 60px;
+        gap: 0;
+        text-align: center;
+    }
+
+    .hero .eyebrow,.hero-proof {
+        justify-content: center;
+    }
+
+    .hero-sub {
+        margin-inline: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-art {
+        height: 390px;
+        transform: scale(.83);
+        margin-top: -5px;
+    }
+
+    .hero-blob {
+        width: 340px;
+        height: 340px;
+    }
+
+    .orbit {
+        width: 370px;
+        height: 370px;
+    }
+
+    .orbit-two {
+        width: 420px;
+        height: 420px;
+    }
+
+    .card-note {
+        left: -5px;
+    }
+
+    .card-mood {
+        right: -5px;
+    }
+
+    .mood-section,.content-section,.shayari-section,.reels-section,.fun-section {
+        padding-top: 75px;
+    }
+
+    .mood-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .mood-options {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .generator-panel {
+        grid-template-columns: 1fr;
+    }
+
+    .generator-controls {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: end;
+    }
+
+    .generator-controls label {
+        grid-column: 1/-1;
+    }
+
+    .generator-controls .btn {
+        grid-column: 1/-1;
+    }
+
+    .message-card {
+        padding: 25px;
+    }
+
+    .message-card p {
+        font-size: 18px;
+    }
+
+    .message-actions {
+        gap: 10px;
+    }
+
+    .message-tag {
+        font-size: 7px;
+    }
+
+    .shayari-toolbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .poetry-card {
+        padding: 40px 18px 20px;
+    }
+
+    .poetry-footer {
+        align-items: flex-start;
+        gap: 12px;
+        flex-direction: column;
+    }
+
+    .split-section {
+        grid-template-columns: 1fr;
+        padding-top: 75px;
+    }
+
+    .music-art {
+        height: 290px;
+        order: 2;
+    }
+
+    .split-copy {
+        order: 1;
+    }
+
+    .reel-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .reel-card {
+        min-height: 160px;
+    }
+
+    .fun-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .fun-card {
+        min-height: 190px;
+    }
+
+    .fun-card p {
+        min-height: auto;
+    }
+
+    .letter-section {
+        grid-template-columns: 1fr;
+        padding-top: 75px;
+        padding-bottom: 70px;
+    }
+
+    .letter-intro h2 {
+        font-size: 39px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .site-footer {
+        justify-content: center;
+        text-align: center;
+        flex-direction: column;
+    }
+
+    .site-footer>div {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .site-footer>small {
+        margin-top: 5px;
+    }
+
+    .letter-paper {
+        padding: 35px 28px;
+    }
+
+    .final-cta {
+        padding: 65px 20px;
+    }
+}
+
+@media (prefers-reduced-motion:reduce) {
+    *,*:before,*:after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+    }
+}
+
+
+/* ================================================================
+   19. SOUND BUTTON STATE
+   ================================================================ */
+
+.sound-off {
+    opacity: .65;
+    filter: grayscale(1);
+}
+
+
+/* ==========================================
+   MULTI-PAGE HEADER – NAVIGATION SIZE
+   ========================================== */
+
+/* Desktop and large screens */
+@media (min-width: 701px) {
+    .site-header {
+        gap: 12px;
+        padding-left: 3vw;
+        padding-right: 3vw;
+    }
+
+    nav {
+        gap: 17px; /* Space between page titles */
+    }
+
+    nav a {
+        font-size: 13px; /* Page title size */
+        font-weight: 700;
+    }
+
+    .brand {
+        font-size: 20px;
+    }
+}
+
+/* Small laptops and tablets */
+@media (min-width: 701px) and (max-width: 1050px) {
+    .site-header {
+        gap: 8px;
+    }
+
+    nav {
+        gap: 9px;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+
+    .brand {
+        font-size: 16px;
+    }
+
+    .brand small {
+        font-size: 7px;
+    }
+
+    .header-actions select {
+        padding: 8px 6px;
+    }
+}
+
+
+/* ================================================================
+   18. RESPONSIVE DESIGN — TABLET & MOBILE
+   ================================================================ */
+
+@media (min-width: 701px) and (max-width: 1050px) {
+    .site-header {
+        gap: 8px;
+    }
+
+    nav {
+        gap: 7px;
+    }
+
+    nav a {
+        font-size: 9px;
+    }
+
+    .brand {
+        font-size: 16px;
+    }
+
+    .brand small {
+        font-size: 7px;
+    }
+
+    .header-actions select {
+        padding: 8px 6px;
+    }
+}
+
+
+/* ---------- MAN JAO NA! polish update ---------- */
+#mainNav a { font-size: .91rem; padding: .58rem .72rem; border-radius: 999px; transition: background .2s ease, color .2s ease, transform .2s ease; }
+#mainNav a:hover { transform: translateY(-2px); }
+#mainNav a.active { background: var(--pink, #ffe0eb); color: var(--ink, #65364a); font-weight: 700; }
+.volume-control { display:flex; align-items:center; gap:5px; color:inherit; font-size:1.05rem; }
+.volume-control input { width:68px; accent-color:#d66b91; cursor:pointer; }
+.openwhen-hero { padding-top: clamp(3rem,7vw,6rem); text-align:center; }
+.openwhen-hero > p { max-width:620px; margin:1rem auto 2.2rem; }
+.openwhen-hero h1 { font-family:Fredoka,sans-serif; font-size:clamp(2.5rem,6vw,4.7rem); line-height:1.08; }
+.openwhen-hero h1 em { color:#d66b91; font-family:"Playfair Display",serif; }
+.openwhen-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; max-width:1000px; margin:2rem auto; }
+.when-card { text-align:left; display:flex; flex-direction:column; gap:.55rem; min-height:185px; padding:1.35rem; border:1px solid rgba(210,120,155,.22); border-radius:22px; background:rgba(255,255,255,.78); color:inherit; box-shadow:0 12px 35px rgba(120,55,85,.07); cursor:pointer; transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease; }
+.when-card:hover { transform:translateY(-5px); box-shadow:0 18px 42px rgba(120,55,85,.13); border-color:#df91ad; }
+.when-card span { font-size:2rem; }.when-card b { font-family:Fredoka,sans-serif; font-size:1.12rem; }.when-card small { line-height:1.5; opacity:.72; }
+.personal-note { max-width:760px; padding-bottom:4rem; }.personal-note textarea { width:100%; box-sizing:border-box; border:1px solid rgba(210,120,155,.35); border-radius:16px; padding:1rem; background:rgba(255,255,255,.75); color:inherit; font:inherit; resize:vertical; }
+.when-signoff { font-family:"Playfair Display",serif; font-style:italic; }
+.dark .when-card,.dark .personal-note textarea { background:rgba(35,27,36,.9); color:inherit; border-color:rgba(230,160,190,.25); }
+@media(max-width:850px){ .openwhen-grid{grid-template-columns:repeat(2,minmax(0,1fr));} #mainNav a{font-size:.95rem;} }
+@media(max-width:560px){ .openwhen-grid{grid-template-columns:1fr;} .when-card{min-height:0;} .volume-control input{width:48px;} }
+@media(prefers-reduced-motion:reduce){.when-card,#mainNav a{transition:none!important;}.when-card:hover,#mainNav a:hover{transform:none;}}
+
+body { animation: mjn-page-in .38s ease both; }
+@keyframes mjn-page-in { from { opacity:0; transform:translateY(5px); } to { opacity:1; transform:translateY(0); } }
+@media print {
+  body * { visibility:hidden !important; }
+  #letterOutput, #letterOutput * { visibility:visible !important; }
+  #letterOutput { position:absolute; inset:0; width:100%; margin:0; padding:0; }
+  #letterOutput .output-actions { display:none !important; }
+  #letterOutput .letter-paper { box-shadow:none !important; border:1px solid #ddd; }
+}
+
+/* Private World navigation */
+.private-world-link{color:var(--pink)!important;font-weight:800!important}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff0f5">
+<meta name="description" content="MAN JA NA! — A little fight. A lot of love.">
+<title>Reel Therapy — MAN JAO NA!</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fredoka:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!-- SHARED STYLES: Edit the design in style.css. -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+<header class="site-header">
+  <!-- BRAND: Change the site name and tagline here. -->
+  <a class="brand" href="index.html" aria-label="Man Ja Na home"><span class="brand-heart">♥</span><span>MAN JA NA<span class="brand-bang">!</span><small>A LITTLE FIGHT. A LOT OF LOVE.</small></span></a>
+  <button class="mobile-menu" id="mobileMenu" aria-label="Open menu">☰</button>
+  <!-- MAIN NAVIGATION: Update these filenames if you rename any page. -->
+  <nav id="mainNav">
+    <a href="index.html" data-i18n="navHome">Home</a><a href="mood.html" data-i18n="navMood">Mood Fix</a><a href="sorry.html" data-i18n="navSorry">Sorry Zone</a><a href="shayari.html" data-i18n="navShayari">Shayari</a><a href="music.html" data-i18n="navMusic">Music</a><a href="reels.html" data-i18n="navReels">Reel Therapy</a><a href="smile.html" data-i18n="navFun">Smile Factory</a><a href="letter.html" data-i18n="navLetter">Love Letter</a><a href="open-when.html" data-i18n="navOpenWhen">Open When</a><a href="chat.html" class="private-world-link">Our Private World 💗</a>
+  </nav>
+  <!-- GLOBAL SETTINGS: Language, sound and theme preferences are shared across pages. -->
+  <div class="header-actions"><select id="language" aria-label="Language"><option value="en">EN</option><option value="bn">বাংলা</option><option value="hi">हिन्दी</option></select><button class="theme-toggle" id="soundToggle" aria-label="Toggle sound effects" title="Sound effects">🔊</button><label class="volume-control" title="Sound volume" aria-label="Sound volume">♪<input id="soundVolume" type="range" min="0" max="1.5" step="0.05" value="1"></label><button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">☾</button></div>
+</header>
+<main>
+<!-- PAGE CONTENT: Edit the text, headings and controls in this section. -->
+<section class="section-wrap reels-section" id="reels">
+<div class="section-heading"><div><div class="eyebrow">SCROLL A LITTLE, SMILE A LOT</div><h2>Reel <em>Therapy</em> 📱</h2></div><p>A tiny collection of wholesome rabbit holes. Find a funny couple moment or send a video that says it all.</p></div>
+<div class="reel-grid">
+<a class="reel-card reel-one" href="https://www.youtube.com/results?search_query=wholesome+funny+couple+moments" rel="noopener" target="_blank"><span>😂</span><b>Couple chaos</b><small>Funny, relatable moments</small><i>Watch videos ↗</i></a>
+<a class="reel-card reel-two" href="https://www.youtube.com/results?search_query=cute+wholesome+couple+moments" rel="noopener" target="_blank"><span>🧸</span><b>Soft moments</b><small>Instant serotonin</small><i>Watch videos ↗</i></a>
+<a class="reel-card reel-three" href="https://www.youtube.com/results?search_query=long+distance+relationship+wholesome" rel="noopener" target="_blank"><span>🌙</span><b>Distance, not feelings</b><small>For the miles-between us</small><i>Watch videos ↗</i></a>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+  <!-- FOOTER: Edit the short message and contact link here. -->
+  <a class="brand footer-brand" href="index.html"><span class="brand-heart">♥</span><span>MAN JA NA!<small>A LITTLE FIGHT. A LOT OF LOVE.</small></span></a><p>Made with a little bit of love and a lot of effort. 💗</p><div><a href="index.html" data-i18n="navHome">Home</a><a href="mood.html">Mood fix</a><a href="letter.html">Write a letter</a><a href="open-when.html" data-i18n="navOpenWhen">Open When</a><a href="chat.html" class="private-world-link">Our Private World 💗</a></div><small>© <span id="year"></span> MAN JA NA! · Be kind to each other.</small>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<!-- SURPRISE POPUP: Change the messages in script.js (the surprises list). -->
+<div class="surprise-modal hidden" id="surpriseModal" role="dialog" aria-modal="true" aria-labelledby="surpriseTitle"><div class="modal-card"><button class="modal-close" id="closeModal" aria-label="Close">×</button><div class="modal-sparkle">✨💗✨</div><div class="eyebrow">A LITTLE SURPRISE FOR YOU</div><h2 id="surpriseTitle">You are someone's favourite notification.</h2><p id="surpriseText">Don't forget to tell them that, too.</p><button class="btn btn-primary" id="anotherSurprise">One more! ↻</button></div></div>
+<!-- SHARED BEHAVIOUR: Page-specific features initialise only when their elements exist. -->
+<script src="script.js"></script>
+</body>
+</html>
